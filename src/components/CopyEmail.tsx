@@ -18,19 +18,9 @@ export default function CopyEmail() {
 
   return (
     <>
-      <span className="flex items-center gap-2">
-        <a href={`mailto:${site.email}`} className="underline-grow transition-colors hover:text-ink">
-          {site.email}
-        </a>
-        <button
-          type="button"
-          onClick={copy}
-          aria-label="Copy email"
-          className="rounded-full border border-line px-2 py-0.5 text-[12px] transition-colors hover:border-accent/50 hover:text-ink"
-        >
-          Copy
-        </button>
-      </span>
+      <button type="button" onClick={copy} className="underline-grow transition-colors hover:text-ink">
+        Copy email
+      </button>
       <span
         role="status"
         className={`fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-full bg-ink px-4 py-2 text-[13px] text-paper shadow-lg transition duration-300 ease-out ${
