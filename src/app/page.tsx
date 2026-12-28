@@ -48,7 +48,7 @@ export default async function Home() {
         <div className="mt-6 max-w-[760px] space-y-2 text-[17px] leading-[1.65] text-mute sm:text-[18px]">
           <p>
             Hi, I&apos;m Serhat. I&apos;m a data engineer with{' '}
-            <span className="font-semibold text-ink">5 years in data</span>, including Azure data engineering at TEMSA, and an{' '}
+            <span className="font-semibold text-ink">5 years in data</span>, including Azure data engineering at TEMSA and an{' '}
             <span className="font-semibold text-ink">M.Sc. in Data Science</span>. I build data pipelines, data
             warehouses and reports that help teams make better decisions.
           </p>
