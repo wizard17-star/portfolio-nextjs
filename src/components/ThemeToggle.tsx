@@ -23,7 +23,7 @@ export default function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-      className="relative flex h-9 w-16 items-center rounded-full border border-line bg-card px-1"
+      className="relative flex h-9 w-16 shrink-0 items-center rounded-full border border-line bg-card px-1"
     >
       <span
         className={`absolute top-1 flex h-7 w-7 items-center justify-center rounded-full bg-ink text-paper transition-transform duration-300 ease-out ${
