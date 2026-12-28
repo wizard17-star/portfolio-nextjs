@@ -22,7 +22,7 @@ async function loadFont(weight: number, text: string) {
 }
 
 const LINE_2 = 'Data Engineer · M.Sc. in Data Science'
-const LINE_3 = '5 years in data engineering · Microsoft certified · Warsaw'
+const LINE_3 = '5 years in data · Microsoft certified · Warsaw'
 
 export default async function OpengraphImage() {
   const [bold, regular] = await Promise.all([loadFont(800, `SA${site.name}`), loadFont(500, LINE_2 + LINE_3)])

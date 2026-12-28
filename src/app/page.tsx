@@ -40,6 +40,7 @@ export default async function Home() {
             <p className="mt-1.5 text-[14px] text-mute">
               Currently at <span className="font-semibold text-ink">BMO</span> · Warsaw, Poland
             </p>
+            <p className="mt-1 text-[14px] text-mute">{site.languages.join(' · ')}</p>
           </div>
           <ThemeToggle />
         </div>
@@ -47,14 +48,14 @@ export default async function Home() {
         <div className="mt-6 max-w-[760px] space-y-2 text-[17px] leading-[1.65] text-mute sm:text-[18px]">
           <p>
             Hi, I&apos;m Serhat. I&apos;m a data engineer with{' '}
-            <span className="font-semibold text-ink">5 years of experience</span> and an{' '}
+            <span className="font-semibold text-ink">5 years in data</span>, including Azure data engineering at TEMSA, and an{' '}
             <span className="font-semibold text-ink">M.Sc. in Data Science</span>. I build data pipelines, data
             warehouses and reports that help teams make better decisions.
           </p>
           <p>
-            Right now I work at <span className="font-semibold text-ink">BMO</span>, closely with the{' '}
-            <span className="font-semibold text-ink">QA and UAT teams</span>: I prepare the test data they need for
-            their test case creation and I support them end to end while they test.
+            Right now I work at <span className="font-semibold text-ink">BMO</span>, where I use{' '}
+            <span className="font-semibold text-ink">SQL</span> to build, validate and mask the data sets that QA and
+            UAT teams rely on across connected banking systems.
           </p>
         </div>
 
@@ -126,8 +127,8 @@ export default async function Home() {
         <Section
           id="projects"
           icon={FolderGit2}
-          title="Latest projects"
-          subtitle="Newest first — click a project to see how the data flows"
+          title="Projects"
+          subtitle="Data engineering first — click a project to see how the data flows"
           index={2}
           action={
             <span className="hidden whitespace-nowrap pt-1 font-mono text-[11px] text-mute [@media(hover:hover)]:sm:inline">
@@ -231,7 +232,6 @@ export default async function Home() {
         <span>
           © {new Date().getFullYear()} {site.name} · Data Engineer · {site.location}
         </span>
-        <span>{site.languages.join(' · ')}</span>
       </footer>
       <BackToTop />
       <SectionNav />

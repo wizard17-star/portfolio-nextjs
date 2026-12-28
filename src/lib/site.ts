@@ -9,7 +9,7 @@ export const site = {
   role: 'Data Engineer',
   headline: 'Data Engineer in Warsaw',
   description:
-    'Serhat Aslan is a Data Engineer in Warsaw, Poland with 5 years of experience in data pipelines, data warehousing and Power BI reporting. M.Sc. in Data Science, Microsoft certified. Currently at BMO supporting QA and UAT teams.',
+    'Serhat Aslan is a Data Engineer in Warsaw, Poland with 5 years in data, including Azure data engineering at TEMSA. Data pipelines, data warehousing and Power BI. M.Sc. in Data Science, Microsoft certified. Currently at BMO.',
   location: 'Warsaw, Poland',
   timeZone: 'Europe/Warsaw',
   email: 'serhataslan0009@gmail.com',
@@ -51,18 +51,17 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    summary: 'Test data and end-to-end test support for QA and UAT teams.',
+    summary: 'SQL-based data sets, validation and masking across connected banking systems.',
     role: 'Test Data Management Specialist',
     company: 'BMO',
     period: '2025 – Present',
     points: [
-      'Work closely with QA and UAT teams and prepare the test data they need to create their test cases.',
-      'Give end-to-end test support, from setting up test data to checking results during test runs.',
-      'Build and manage test data sets for many connected banking systems.',
-      'Mask and anonymize sensitive data so test environments are safe to use.',
-      'Use SQL to find, extract and validate data and to solve data issues quickly.',
+      'Build and maintain data sets that stay consistent across many connected banking systems.',
+      'Use SQL to extract, prepare and validate data and to trace data issues to their source.',
+      'Mask and anonymize sensitive banking data so test environments are safe to use.',
+      'Work with QA and UAT teams to turn test cases into data requirements and deliver the data end to end.',
     ],
-    tech: ['SQL', 'Test Data Management', 'End-to-end testing', 'UAT', 'Data Masking'],
+    tech: ['SQL', 'Data Validation', 'Data Masking', 'Test Data Management', 'UAT'],
   },
   {
     summary: 'Reporting systems and business data structures.',
@@ -129,7 +128,7 @@ export type Project = {
   title: string
   /** Short context shown next to the title, e.g. "M.Sc. thesis" */
   tag: string
-  /** When the project was built, newest first */
+  /** When the project was built */
   date: string
   /** How data moves through the system, left to right */
   flow: string[]
@@ -138,8 +137,27 @@ export type Project = {
   github?: string
 }
 
-/** Newest first. Dates come from the GitHub repositories and the CV. */
+/** Data engineering work first, then ML and LLM projects. Dates come from the GitHub repositories and the CV. */
 export const projects: Project[] = [
+  {
+    title: 'Modern Data Warehouse on Azure',
+    tag: 'TEMSA',
+    date: '2023 – 2024',
+    flow: ['SAP · Salesforce · Dynamics · Karmak', 'Azure Data Factory', 'SQL Server DWH', 'Power BI'],
+    description:
+      'CI/CD-driven cloud warehouse unifying 25+ source applications. Replaced legacy data services with Azure Data Factory and streamlined data flow across platforms.',
+    tech: ['Azure Data Factory', 'SQL Server', 'Data Warehousing', 'CI/CD'],
+  },
+  {
+    title: 'CDC Data Platform',
+    tag: 'streaming',
+    date: 'Jan 2026',
+    flow: ['PostgreSQL', 'Debezium', 'Kafka', 'Spark', 'Delta Lake · Bronze → Silver → Gold'],
+    description:
+      'End-to-end change data capture: every Postgres insert, update and delete is captured by Debezium, streamed through Kafka and processed by Spark into a medallion lakehouse on Delta Lake and MinIO, with a star schema in Gold. Fully Dockerized.',
+    tech: ['Kafka', 'Debezium', 'Spark', 'Delta Lake', 'Docker'],
+    github: 'https://github.com/wizard17-star/data-platform',
+  },
   {
     title: 'DRAM-T',
     tag: 'M.Sc. thesis',
@@ -161,16 +179,6 @@ export const projects: Project[] = [
     github: 'https://github.com/wizard17-star/Consumer-Complaints-Classification',
   },
   {
-    title: 'CDC Data Platform',
-    tag: 'streaming',
-    date: 'Jan 2026',
-    flow: ['PostgreSQL', 'Debezium', 'Kafka', 'Spark', 'Delta Lake · Bronze → Silver → Gold'],
-    description:
-      'End-to-end change data capture: every Postgres insert, update and delete is captured by Debezium, streamed through Kafka and processed by Spark into a medallion lakehouse on Delta Lake and MinIO, with a star schema in Gold. Fully Dockerized.',
-    tech: ['Kafka', 'Debezium', 'Spark', 'Delta Lake', 'Docker'],
-    github: 'https://github.com/wizard17-star/data-platform',
-  },
-  {
     title: 'AI Travel Assistant',
     tag: 'LLM app',
     date: 'Jun 2025',
@@ -189,15 +197,6 @@ export const projects: Project[] = [
       'Compares retrieval-augmented generation techniques (hybrid retrieval, reranking, metadata filtering, chain-of-thought) with Gemini, FAISS and Sentence Transformers.',
     tech: ['Python', 'Gemini', 'FAISS', 'Streamlit'],
     github: 'https://github.com/wizard17-star/TEG-Project',
-  },
-  {
-    title: 'Modern Data Warehouse on Azure',
-    tag: 'TEMSA',
-    date: '2023 – 2024',
-    flow: ['SAP · Salesforce · Dynamics · Karmak', 'Azure Data Factory', 'SQL Server DWH', 'Power BI'],
-    description:
-      'CI/CD-driven cloud warehouse unifying 25+ source applications. Replaced legacy data services with Azure Data Factory and streamlined data flow across platforms.',
-    tech: ['Azure Data Factory', 'SQL Server', 'Data Warehousing', 'CI/CD'],
   },
 ]
 
