@@ -53,9 +53,10 @@ export default async function Home() {
             warehouses and reports that help teams make better decisions.
           </p>
           <p>
-            Right now I work at <span className="font-semibold text-ink">BMO</span>, where I use{' '}
-            <span className="font-semibold text-ink">SQL</span> to build, validate and mask the data sets that QA and
-            UAT teams rely on across connected banking systems.
+            Right now I work at <span className="font-semibold text-ink">BMO</span>, where I partner with{' '}
+            <span className="font-semibold text-ink">QA and UAT teams</span> to prepare the test data behind their test
+            cases, using <span className="font-semibold text-ink">SQL</span> to extract, validate and mask data across
+            connected banking systems.
           </p>
         </div>
 

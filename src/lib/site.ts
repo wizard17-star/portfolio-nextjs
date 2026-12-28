@@ -51,15 +51,16 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    summary: 'SQL-based data sets, validation and masking across connected banking systems.',
+    summary: 'Test data for QA and UAT teams, prepared with SQL across connected banking systems.',
     role: 'Test Data Management Specialist',
     company: 'BMO',
     period: '2025 – Present',
     points: [
-      'Build and maintain data sets that stay consistent across many connected banking systems.',
-      'Use SQL to extract, prepare and validate data and to trace data issues to their source.',
+      'Partner with QA and UAT teams to prepare test data that matches the requirements of their test cases.',
+      'Use SQL to extract, prepare and validate data and to resolve data issues quickly.',
+      'Build and manage test data sets across many connected banking systems.',
       'Mask and anonymize sensitive banking data so test environments are safe to use.',
-      'Work with QA and UAT teams to turn test cases into data requirements and deliver the data end to end.',
+      'Support test runs end to end, from setting up the data to checking the results.',
     ],
     tech: ['SQL', 'Data Validation', 'Data Masking', 'Test Data Management', 'UAT'],
   },
